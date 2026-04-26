@@ -1,0 +1,254 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="UTF-8">
+<title>Talk to Me</title>
+
+<style>
+body {
+  margin: 0;
+  font-family: 'Georgia', serif;
+  background: #f5f0eb;
+  background-image: url('https://www.transparenttextures.com/patterns/old-wall.png');
+  color: #5a2a2a;
+}
+
+/* PAGE */
+.page {
+  display: none;
+  flex-direction: column;
+  align-items: center;
+  padding: 20px;
+}
+
+.active {
+  display: flex;
+}
+
+/* COVER */
+.cover-img {
+  width: 180px;
+  height: 180px;
+  border-radius: 50%;
+  object-fit: cover;
+  margin: 20px 0;
+  border: 3px solid #fff;
+  box-shadow: 0 10px 25px rgba(0,0,0,0.2);
+}
+
+/* GRID */
+.letter-container {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 20px;
+  width: 95%;
+  max-width: 1100px;
+  align-items: start;
+}
+
+/* LETTER */
+.letter {
+  background: linear-gradient(145deg, #fffaf0, #f3e8d9);
+  padding: 20px;
+  border-radius: 10px;
+  box-shadow: 0 8px 20px rgba(0,0,0,0.15);
+  line-height: 1.6;
+  position: relative;
+  background-image: url('https://www.transparenttextures.com/patterns/paper-fibers.png');
+}
+
+/* TORN EFFECT */
+.letter::before,
+.letter::after {
+  content: "";
+  position: absolute;
+  left: 0;
+  width: 100%;
+  height: 20px;
+  background: radial-gradient(circle at 10px 10px, transparent 10px, #f5f0eb 11px);
+  background-size: 20px 20px;
+}
+
+.letter::before { top: -10px; }
+.letter::after { bottom: -10px; }
+
+.title {
+  font-weight: bold;
+  margin-bottom: 10px;
+}
+
+/* BUTTON */
+button {
+  margin-top: 20px;
+  padding: 10px 20px;
+  border: none;
+  background: #7a1f1f;
+  color: white;
+  border-radius: 5px;
+  cursor: pointer;
+}
+
+button:hover {
+  background: #a83232;
+}
+</style>
+</head>
+
+<body>
+
+<audio id="music" loop>
+  <source src="sinto_sitepu_cold-play-fix-you-mp3 (mp3cut.net).mp3" type="audio/mpeg">
+</audio>
+
+<!-- PAGE 1 -->
+<div id="page1" class="page active">
+  <h1>Talk to Me</h1>
+  <h2>by Dilan</h2>
+
+  <!-- GANTI FOTO -->
+  <img src="f.jpg" class="cover-img">
+
+  <button onclick="nextPage()">Next</button>
+</div>
+
+<!-- PAGE 2 -->
+<div id="page2" class="page">
+
+<div class="letter-container">
+
+<!-- 1 -->
+<div class="letter">
+<div class="title">Mereka bersamaku:</div>
+Aku sering berpikir,
+di dunia yang penuh dengan orang yang datang dan pergi,
+aku masih diberi sesuatu yang tidak semua orang punya—
+sahabat yang benar-benar tinggal.
+Mereka bukan hanya hadir di saat semuanya baik-baik saja,
+tapi juga di saat aku bahkan tidak tahu harus jadi siapa.
+Di saat aku lelah menjelaskan perasaan,
+mereka sudah lebih dulu mengerti tanpa perlu banyak kata.
+Aku pernah berada di titik terendahku,
+merasa sendirian di tengah banyaknya manusia.
+Tapi mereka datang, bukan untuk memperbaiki segalanya,
+melainkan untuk memastikan aku tidak menghadapi semuanya sendiri.
+Sahabat bukan tentang seberapa sering kita tertawa bersama,
+tapi tentang siapa yang tetap duduk di sampingmu
+saat kamu bahkan tidak punya tenaga untuk tersenyum.
+Mereka tahu sisi terburukku,
+mendengar keluh kesahku yang berulang-ulang,
+melihat aku jatuh di tempat yang sama,
+tapi tidak pernah memilih pergi.
+Dan dari mereka aku belajar,
+bahwa tidak semua orang akan meninggalkanmu
+ketika kamu sedang tidak baik-baik saja.
+Aku mungkin tidak selalu bisa mengungkapkan dengan kata-kata,
+tapi dalam diamku, aku selalu bersyukur—
+karena di antara semua hal yang pernah hilang,
+Tuhan masih menitipkan mereka untuk tetap tinggal.
+Mereka bukan sekadar sahabat.
+Mereka adalah tempatku kembali,
+saat dunia terasa terlalu berat untuk dihadapi sendiri.
+Dan jika suatu hari nanti aku harus kehilangan banyak hal lagi,
+aku harap satu hal tetap sama:
+mereka masih ada,
+di sana—
+menjadi alasan kenapa aku tetap kuat sampai sekarang.
+</div>
+
+<!-- 2 -->
+<div class="letter">
+<div class="title">Me and my brother:</div>
+Kami pernah berdiri di tempat yang sama—
+kehilangan seseorang yang dulu kami kira akan tinggal selamanya.
+Luka kami berbeda cerita,
+tapi rasanya sama: sepi yang datang tiba-tiba.
+Di saat orang lain pergi,
+kami justru saling menemukan.
+Bukan untuk menghapus rasa sakit,
+tapi untuk memastikan satu sama lain tidak tenggelam sendirian.
+Kami saling menguatkan dengan cara sederhana,
+mendengarkan tanpa menghakimi,
+menemani tanpa lelah,
+dan bertahan bersama di hari-hari yang terasa paling berat.
+Mungkin kami sama-sama patah,
+tapi anehnya, dari retakan itu
+kami belajar jadi lebih kuat—
+karena setidaknya, kami tidak sendirian
+</div>
+
+<!-- 3 -->
+<div class="letter">
+<div class="title">But In Sastra Indonesia:</div>
+Aku tak pernah berniat menaruhmu sedalam ini
+pada tempat yang bahkan tak bisa lagi dijangkau logika.
+Namun entah sejak kapan, namamu tumbuh menjadi sesuatu yang sulit dikendalikan.
+Aku mencintaimu dengan cara yang berlebihan
+bukan karena kamu meminta, tapi karena hatiku tak tahu batas yang seharusnya ada.
+Segalanya tentangmu menjadi pusat dari banyak hal:
+hari-hariku, pikiranku, bahkan hal-hal kecil yang dulu tak pernah berarti.
+Aku tahu, mencintai seharusnya tidak menyakitkan,
+tidak membuat seseorang kehilangan dirinya sendiri.
+Namun di antara semua itu, aku justru tetap bertahan
+seolah rasa ini lebih kuat dari apa pun yang mencoba menghentikannya.
+Mungkin aku terlalu cinta, hingga lupa bagaimana caranya mencintai dengan wajar.
+Namun jika harus memilih, aku tetap akan jatuh dengan cara yang sama
+meski harus kembali ke titik yang sama: mencintaimu tanpa pernah cukup.
+</div>
+
+<!-- 4 -->
+<div class="letter">
+<div class="title">Dalam Versiku Sendiri:</div>
+Aku tak pernah merencanakan perasaan ini tumbuh sejauh ini,
+tak pernah berniat menjadikanmu pusat dari segala yang dulu biasa saja.
+Namun entah bagaimana, namamu menetap—
+bukan sekadar di ingatan, tapi di setiap hal yang tak bisa aku hindari.
+Aku mencintaimu tanpa ukuran yang jelas,
+bukan karena kamu meminta,
+tapi karena hatiku tak pernah diajarkan
+bagaimana cara berhenti sebelum terlalu dalam.
+Hari-hariku berubah pelan-pelan,
+hal-hal kecil mulai membawa bayanganmu,
+dan tanpa sadar, aku kehilangan batas
+antara rindu yang wajar dan rindu yang berlebihan.
+Aku tahu, mencintai seharusnya tidak menyakitkan,
+tidak membuat seseorang lupa pulang pada dirinya sendiri.
+Tapi anehnya, aku tetap bertahan,
+seolah perasaan ini lebih kuat
+daripada semua alasan untuk melepaskan.
+Mungkin aku memang terlalu jauh jatuh,
+sampai lupa bagaimana rasanya berdiri tanpa kamu.
+Namun jika waktu diulang,
+aku rasa aku akan tetap memilih hal yang sama:
+mencintaimu, bahkan ketika tahu
+rasanya tak akan pernah cukup.
+</div>
+
+</div>
+
+<button onclick="toggleMusic()">Pause / Play</button>
+<button onclick="backPage()">Back</button>
+
+</div>
+
+<script>
+const music = document.getElementById("music");
+
+function nextPage() {
+  document.getElementById("page1").classList.remove("active");
+  document.getElementById("page2").classList.add("active");
+  music.play();
+}
+
+function backPage() {
+  document.getElementById("page2").classList.remove("active");
+  document.getElementById("page1").classList.add("active");
+  music.pause();
+}
+
+function toggleMusic() {
+  music.paused ? music.play() : music.pause();
+}
+</script>
+
+</body>
+</html>
